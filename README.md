@@ -1,4 +1,9 @@
-##Ethereum-Transaction-Security-Analyzer##
+# Ethereum Transaction Security Analyzer
+
+It's hard to tell what happened when you look at a digital money transfer as a string of letters and numbers.<br>
+This tool reads the transfer and explains what moved, who was allowed to move it, and what looks unusual.<br>
+For example, it can flag when someone was given permission to move an unlimited amount of a token.
+
 Ethereum-Transaction-Security-Analyzer is a minimal command-line and API tool that analyzes an EVM transaction hash (Ethereum, BSC, etc.) to produce a structured JSON report containing:
 Transaction metadata
 Decoded ERC-20 Transfer and Approval events
